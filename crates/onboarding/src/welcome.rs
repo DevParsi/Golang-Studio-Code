@@ -187,7 +187,7 @@ impl Render for WelcomePage {
                                     .gap_4()
                                     .child(Vector::square(VectorName::ZedLogo, rems(2.)))
                                     .child(
-                                        div().child(Headline::new("Welcome to Zed")).child(
+                                        div().child(Headline::new("Welcome to Golang Studio Code")).child(
                                             Label::new("The editor for what's next")
                                                 .size(LabelSize::Small)
                                                 .color(Color::Muted)

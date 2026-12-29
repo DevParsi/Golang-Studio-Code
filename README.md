@@ -27,9 +27,19 @@ Golang Studio Code (GSCode) is a fork of the Zed editor, tailored for Go develop
 ### Linux
 
 ```bash
-sudo apt-get install -y libx11-dev libxkbcommon-dev libwayland-dev libvulkan-dev libssl-dev pkg-config
-
+scripts/setup-sysroot.sh
+source /tmp/gsc-env.sh
 cargo build --release --package gscode
+```
+
+`scripts/setup-sysroot.sh` downloads the needed Ubuntu packages and extracts
+them into `/tmp/sysroot`, then writes the build environment to `/tmp/gsc-env.sh`.
+This works without root.
+
+Without the script, install these system packages instead:
+
+```bash
+sudo apt-get install -y libx11-dev libxkbcommon-dev libwayland-dev libvulkan-dev libssl-dev pkg-config
 ```
 
 ### macOS
@@ -43,6 +53,10 @@ cargo build --release --package gscode
 ```bash
 cargo build --release --package gscode
 ```
+
+## Screenshots
+
+![GSCode About dialog](docs/gscode-shot.png)
 
 ## Roadmap
 
