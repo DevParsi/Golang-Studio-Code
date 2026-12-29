@@ -54,6 +54,10 @@ cargo build --release --package gscode
 cargo build --release --package gscode
 ```
 
+## Screenshots
+
+![GSCode About dialog](docs/gscode-shot.png)
+
 ## Roadmap
 
 - Enhanced Go debugging support
