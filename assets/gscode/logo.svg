@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="16" fill="#00ADD8"/>
+  <text x="64" y="78" font-family="Arial, sans-serif" font-size="64" font-weight="bold" fill="white" text-anchor="middle">G</text>
+  <!-- Go gopher-style mark -->
+  <ellipse cx="90" cy="90" rx="12" ry="8" fill="#fff" opacity="0.8"/>
+  <circle cx="84" cy="86" r="4" fill="#000"/>
+  <circle cx="96" cy="86" r="4" fill="#000"/>
+</svg>
