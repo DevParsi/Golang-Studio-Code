@@ -211,7 +211,7 @@ pub fn check(_: &Check, window: &mut Window, cx: &mut App) {
     if let Some(message) = option_env!("ZED_UPDATE_EXPLANATION") {
         drop(window.prompt(
             gpui::PromptLevel::Info,
-            "Zed was installed via a package manager.",
+            "GSCode was installed via a package manager.",
             Some(message),
             &["Ok"],
             cx,
@@ -222,7 +222,7 @@ pub fn check(_: &Check, window: &mut Window, cx: &mut App) {
     if let Ok(message) = env::var("ZED_UPDATE_EXPLANATION") {
         drop(window.prompt(
             gpui::PromptLevel::Info,
-            "Zed was installed via a package manager.",
+            "GSCode was installed via a package manager.",
             Some(&message),
             &["Ok"],
             cx,
@@ -858,7 +858,7 @@ async fn install_release_linux(
 
     anyhow::ensure!(
         output.status.success(),
-        "failed to copy Zed update from {:?} to {:?}: {:?}",
+        "failed to copy GSCode update from {:?} to {:?}: {:?}",
         from,
         to,
         String::from_utf8_lossy(&output.stderr)

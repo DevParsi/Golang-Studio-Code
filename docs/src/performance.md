@@ -1,4 +1,4 @@
-How to use our internal tools to profile and keep Zed fast.
+How to use our internal tools to profile and keep GSCode fast.
 
 # Flamechart/CPU profiling
 
@@ -8,7 +8,7 @@ the browser. See its README on how to install and run.
 
 # Task/Async profiling
 
-Get a profile of the zed foreground executor and background executors. Check if
+Get a profile of the gscode foreground executor and background executors. Check if
 anything is blocking the foreground too long or taking too much (clock) time in
 the background.
 
@@ -28,7 +28,7 @@ look at the results live.
 
 ## To Save a Trace:
 
-- Run the action: `zed open performance profiler`
+- Run the action: `gscode open performance profiler`
 - Hit the save button. This opens a save dialog or if that fails to open the trace gets saved in your working directory.
 - Convert the profile so it can be imported in tracy using the importer: `./tracy-import-miniprofiler <path to performance_profile.miniprof> output.tracy`
 - Go to <https://tracy.nereid.pl/> hit the 'power button' in the top left and then open saved trace.

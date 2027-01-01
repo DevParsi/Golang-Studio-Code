@@ -513,7 +513,7 @@ fn unstable_version_notification(cx: &mut App) {
     struct WindowsNightly;
     show_app_notification(NotificationId::unique::<WindowsNightly>(), cx, |cx| {
         cx.new(|cx| {
-            MessageNotification::new("You're using an unstable version of Zed (Nightly)", cx)
+            MessageNotification::new("You're using an unstable version of GSCode (Nightly)", cx)
                 .primary_message("Download Stable")
                 .primary_icon_color(Color::Accent)
                 .primary_icon(IconName::Download)
@@ -1920,7 +1920,7 @@ fn open_telemetry_log_file(
     cx: &mut Context<Workspace>,
 ) {
     const HEADER: &str = concat!(
-        "// Zed collects anonymous usage data to help us understand how people are using the app.\n",
+        "// GSCode collects anonymous usage data to help us understand how people are using the app.\n",
         "// Telemetry can be disabled via the `settings.json` file.\n",
         "// Here is the data that has been reported for the current session:\n",
     );

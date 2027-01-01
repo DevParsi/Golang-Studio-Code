@@ -522,7 +522,7 @@ impl EditPredictionProvider for FakeNonZedEditPredictionProvider {
     }
 
     fn display_name() -> &'static str {
-        "Fake Non-Zed Provider"
+        "Fake Non-GSCode Provider"
     }
 
     fn show_completions_in_menu() -> bool {

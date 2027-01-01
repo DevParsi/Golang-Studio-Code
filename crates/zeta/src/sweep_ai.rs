@@ -373,7 +373,7 @@ fn write_event(
 
 fn debug_info(cx: &gpui::App) -> Arc<str> {
     format!(
-        "Zed v{version} ({sha}) - OS: {os} - Zed v{version}",
+        "GSCode v{version} ({sha}) - OS: {os} - GSCode v{version}",
         version = release_channel::AppVersion::global(cx),
         sha = release_channel::AppCommitSha::try_global(cx)
             .map_or("unknown".to_string(), |sha| sha.full()),

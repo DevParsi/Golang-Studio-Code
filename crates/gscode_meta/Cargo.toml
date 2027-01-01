@@ -2,10 +2,12 @@
 description = "GSCode metadata and attribution."
 edition.workspace = true
 name = "gscode_meta"
-version = "0.215.3"
+version = "0.1.0"
 publish.workspace = true
 license = "GPL-3.0-or-later"
 authors = ["Argneshin <info@argneshin.ir>"]
+repository = "https://github.com/DevParsi/Golang-Studio-Code"
+homepage = "https://argneshin.ir"
 
 [lints]
 workspace = true

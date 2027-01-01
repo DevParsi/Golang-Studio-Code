@@ -123,7 +123,7 @@ impl Render for StoryWrapper {
             .flex()
             .flex_col()
             .size_full()
-            .font_family(".ZedMono")
+            .font_family(".GSCodeMono")
             .child(self.story.clone())
     }
 }

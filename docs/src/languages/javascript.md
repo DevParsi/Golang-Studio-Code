@@ -1,6 +1,6 @@
 # JavaScript
 
-JavaScript support is available natively in Zed.
+JavaScript support is available natively in GSCode.
 
 - Tree-sitter: [tree-sitter/tree-sitter-javascript](https://github.com/tree-sitter/tree-sitter-javascript)
 - Language Server: [yioneko/vtsls](https://github.com/yioneko/vtsls)
@@ -33,18 +33,18 @@ For example, if you have Prettier installed and on your `PATH`, you can use it t
 
 ## JSX
 
-Zed supports JSX syntax highlighting out of the box.
+GSCode supports JSX syntax highlighting out of the box.
 
 In JSX strings, the [`tailwindcss-language-server`](./tailwindcss.md) is used to provide autocompletion for Tailwind CSS classes.
 
 ## JSDoc
 
-Zed supports JSDoc syntax in JavaScript and TypeScript comments that match the JSDoc syntax.
-Zed uses [tree-sitter/tree-sitter-jsdoc](https://github.com/tree-sitter/tree-sitter-jsdoc) for parsing and highlighting JSDoc.
+GSCode supports JSDoc syntax in JavaScript and TypeScript comments that match the JSDoc syntax.
+GSCode uses [tree-sitter/tree-sitter-jsdoc](https://github.com/tree-sitter/tree-sitter-jsdoc) for parsing and highlighting JSDoc.
 
 ## ESLint
 
-You can configure Zed to format code using `eslint --fix` by running the ESLint code action when formatting:
+You can configure GSCode to format code using `eslint --fix` by running the ESLint code action when formatting:
 
 ```json [settings]
 {
@@ -177,7 +177,7 @@ You can configure ESLint's `workingDirectory` setting:
 
 ## Debugging
 
-Zed supports debugging JavaScript code out of the box with `vscode-js-debug`.
+GSCode supports debugging JavaScript code out of the box with `vscode-js-debug`.
 The following can be debugged without writing additional configuration:
 
 - Tasks from `package.json`
@@ -189,7 +189,7 @@ Run {#action debugger::Start} ({#kb debugger::Start}) to see a contextual list o
 >
 > **Note:** Node test is automatically detected when `@types/node` is present in `package.json` (requires Node.js 20+).
 
-As for all languages, configurations from `.vscode/launch.json` are also available for debugging in Zed.
+As for all languages, configurations from `.vscode/launch.json` are also available for debugging in GSCode.
 
 If your use-case isn't covered by any of these, you can take full control by adding debug configurations to `.zed/debug.json`. See below for example configurations.
 

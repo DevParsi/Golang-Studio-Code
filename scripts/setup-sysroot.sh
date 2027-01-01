@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright © Argneshin · Just DevParsi & Coffee
 # Recreate the local sysroot used to build and run GSCode on Linux without root.
 # It downloads the needed Ubuntu (noble) packages and extracts them into a
 # directory (default: /tmp/sysroot), then writes /tmp/gsc-env.sh with the

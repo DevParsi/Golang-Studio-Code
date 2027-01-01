@@ -154,11 +154,11 @@ impl Component for Vector {
                         "Different Vectors",
                         vec![
                             single_example(
-                                "Zed Logo",
+                                "GSCode Logo",
                                 Vector::square(VectorName::ZedLogo, rems(8.)).into_any_element(),
                             ),
                             single_example(
-                                "Zed X Copilot",
+                                "GSCode X Copilot",
                                 Vector::square(VectorName::ZedXCopilot, rems(8.))
                                     .into_any_element(),
                             ),

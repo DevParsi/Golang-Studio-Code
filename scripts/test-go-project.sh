@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright © Argneshin · Just DevParsi & Coffee
 set -euxo pipefail
 
 # Test script - scaffolds a Go project and prints the path.

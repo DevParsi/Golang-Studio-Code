@@ -1,11 +1,13 @@
 [package]
-description = "The fast, collaborative code editor."
+description = "Golang Studio Code (GSCode) — a native, fast IDE for Go"
 edition.workspace = true
 name = "gscode"
-version = "0.215.3"
+version = "0.1.0"
 publish.workspace = true
 license = "GPL-3.0-or-later"
 authors = ["Argneshin <info@argneshin.ir>"]
+repository = "https://github.com/DevParsi/Golang-Studio-Code"
+homepage = "https://argneshin.ir"
 
 [lints]
 workspace = true

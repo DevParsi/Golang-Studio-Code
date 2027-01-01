@@ -1,4 +1,6 @@
 //! Status bar item showing Go version.
+//!
+//! Copyright © Argneshin · Just DevParsi & Coffee
 
 use gpui::{Context, Render, Window, IntoElement};
 use std::process::Command;

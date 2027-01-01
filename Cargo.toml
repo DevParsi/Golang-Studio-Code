@@ -854,6 +854,11 @@ time_format = { codegen-units = 1 }
 ui_input = { codegen-units = 1 }
 zed_actions = { codegen-units = 1 }
 
+# Note: codegen-units = 1 gives the best optimization, but building gpui with
+# it can be OOM-killed in constrained environments (small VMs, CI runners).
+# For release builds in those environments, use scripts/build-release-linux.sh,
+# which sets CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16 (plus opt-level=z, thin LTO,
+# and strip) and then strips the binary before packaging.
 [profile.release]
 debug = "limited"
 lto = "thin"

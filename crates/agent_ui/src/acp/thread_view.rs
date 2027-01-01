@@ -1701,7 +1701,7 @@ impl AcpThreadView {
                         this,
                         AuthRequired {
                             description: Some(
-                                "GOOGLE_API_KEY must be set in the environment to use Vertex AI authentication for Gemini CLI. Please export it and restart Zed."
+                                "GOOGLE_API_KEY must be set in the environment to use Vertex AI authentication for Gemini CLI. Please export it and restart GSCode."
                                     .to_owned(),
                             ),
                             provider_id: None,
@@ -3599,7 +3599,7 @@ impl AcpThreadView {
         cx: &mut Context<Self>,
     ) -> AnyElement {
         let (heading_label, description_label) = (
-            format!("Upgrade {} to work with Zed", self.agent.name()),
+            format!("Upgrade {} to work with GSCode", self.agent.name()),
             if version.is_empty() {
                 format!(
                     "Currently using {}, which does not report a valid --version",
@@ -4521,13 +4521,13 @@ impl AcpThreadView {
         let following = self.is_following(cx);
 
         let tooltip_label = if following {
-            if self.agent.name() == "Zed Agent" {
+            if self.agent.name() == "GSCode Agent" {
                 format!("Stop Following the {}", self.agent.name())
             } else {
                 format!("Stop Following {}", self.agent.name())
             }
         } else {
-            if self.agent.name() == "Zed Agent" {
+            if self.agent.name() == "GSCode Agent" {
                 format!("Follow the {}", self.agent.name())
             } else {
                 format!("Follow {}", self.agent.name())
@@ -5071,7 +5071,7 @@ impl AcpThreadView {
 
             let tooltip_meta = || {
                 SharedString::new(
-                    "Rating the thread sends all of your current conversation to the Zed team.",
+                    "Rating the thread sends all of your current conversation to the GSCode team.",
                 )
             };
 
@@ -5560,7 +5560,7 @@ impl AcpThreadView {
 
     fn render_payment_required_error(&self, cx: &mut Context<Self>) -> Callout {
         const ERROR_MESSAGE: &str =
-            "You reached your free usage limit. Upgrade to Zed Pro for more prompts.";
+            "You reached your free usage limit. Upgrade to GSCode Pro for more prompts.";
 
         Callout::new()
             .severity(Severity::Error)
@@ -5605,7 +5605,7 @@ impl AcpThreadView {
                 "Upgrade to usage-based billing for more prompts."
             }
             cloud_llm_client::Plan::V1(PlanV1::ZedProTrial)
-            | cloud_llm_client::Plan::V1(PlanV1::ZedFree) => "Upgrade to Zed Pro for more prompts.",
+            | cloud_llm_client::Plan::V1(PlanV1::ZedFree) => "Upgrade to GSCode Pro for more prompts.",
             cloud_llm_client::Plan::V2(_) => "",
         };
 
@@ -5808,7 +5808,7 @@ fn loading_contents_spinner(size: IconSize) -> AnyElement {
 }
 
 fn placeholder_text(agent_name: &str, has_commands: bool) -> String {
-    if agent_name == "Zed Agent" {
+    if agent_name == "GSCode Agent" {
         format!("Message the {} — @ to include context", agent_name)
     } else if has_commands {
         format!(

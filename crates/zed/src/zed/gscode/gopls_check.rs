@@ -1,4 +1,6 @@
 //! Startup check for gopls binary.
+//!
+//! Copyright © Argneshin · Just DevParsi & Coffee
 
 use gpui::App;
 use std::process::Command;

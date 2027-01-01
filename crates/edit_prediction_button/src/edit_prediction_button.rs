@@ -204,7 +204,7 @@ impl Render for EditPredictionButton {
                                         cx.open_url(activate_url.as_str())
                                     })
                                     .entry(
-                                        "Use Zed AI",
+                                        "Use GSCode AI",
                                         None,
                                         move |_, cx| {
                                             set_completion_provider(
@@ -268,7 +268,7 @@ impl Render for EditPredictionButton {
                                     )
                                     .separator()
                                     .entry(
-                                        "Use Zed AI instead",
+                                        "Use GSCode AI instead",
                                         None,
                                         move |_, cx| {
                                             set_completion_provider(
@@ -512,7 +512,7 @@ impl EditPredictionButton {
         let available_providers = self.get_available_providers(cx);
 
         const ZED_AI_CALLOUT: &str =
-            "Zed's edit prediction is powered by Zeta, an open-source, dataset mode.";
+            "GSCode's edit prediction is powered by Zeta, an open-source, dataset mode.";
         const USE_SWEEP_API_TOKEN_CALLOUT: &str =
             "Set the SWEEP_API_TOKEN environment variable to use Sweep";
 
@@ -529,7 +529,7 @@ impl EditPredictionButton {
 
                 menu = match provider {
                     EditPredictionProvider::Zed => menu.item(
-                        ContextMenuEntry::new("Zed AI")
+                        ContextMenuEntry::new("GSCode AI")
                             .documentation_aside(
                                 DocumentationSide::Left,
                                 DocumentationEdge::Bottom,
@@ -602,7 +602,7 @@ impl EditPredictionButton {
                     move |_window, cx| hide_copilot(fs.clone(), cx)
                 })
                 .separator()
-                .entry("Use Zed AI", None, {
+                .entry("Use GSCode AI", None, {
                     let fs = fs.clone();
                     move |_window, cx| {
                         set_completion_provider(fs.clone(), cx, EditPredictionProvider::Zed)
@@ -778,7 +778,7 @@ impl EditPredictionButton {
                                 .child(
                                     Label::new(indoc!{
                                         "Help us improve our open dataset model by sharing data from open source repositories. \
-                                        Zed must detect a license file in your repo for this setting to take effect. \
+                                        GSCode must detect a license file in your repo for this setting to take effect. \
                                         Files with sensitive data and secrets are excluded by default."
                                     })
                                 )
@@ -831,7 +831,7 @@ impl EditPredictionButton {
                 .icon_color(Color::Muted)
                 .documentation_aside(DocumentationSide::Left, DocumentationEdge::Top, |_| {
                     Label::new(indoc!{"
-                        Open your settings to add sensitive paths for which Zed will never predict edits."}).into_any_element()
+                        Open your settings to add sensitive paths for which GSCode will never predict edits."}).into_any_element()
                 })
                 .handler(move |window, cx| {
                     if let Some(workspace) = window.root().flatten() {
@@ -1011,7 +1011,7 @@ impl EditPredictionButton {
                         },
                         |_window, cx| cx.open_url(&zed_urls::account_url(cx)),
                     )
-                    .entry("Upgrade to Zed Pro or contact us.", None, |_window, cx| {
+                    .entry("Upgrade to GSCode Pro or contact us.", None, |_window, cx| {
                         cx.open_url(&zed_urls::account_url(cx))
                     })
                     .separator();

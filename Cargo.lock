@@ -7409,7 +7409,7 @@ dependencies = [
 
 [[package]]
 name = "gscode"
-version = "0.215.3"
+version = "0.1.0"
 dependencies = [
  "acp_tools",
  "activity_indicator",
@@ -7564,7 +7564,7 @@ dependencies = [
 
 [[package]]
 name = "gscode_meta"
-version = "0.215.3"
+version = "0.1.0"
 dependencies = [
  "semver",
 ]

@@ -2159,7 +2159,7 @@ impl TextThreadEditor {
     }
 
     fn render_payment_required_error(&self, cx: &mut Context<Self>) -> AnyElement {
-        const ERROR_MESSAGE: &str = "Free tier exceeded. Subscribe and add payment to continue using Zed LLMs. You'll be billed at cost for tokens used.";
+        const ERROR_MESSAGE: &str = "Free tier exceeded. Subscribe and add payment to continue using GSCode LLMs. You'll be billed at cost for tokens used.";
 
         v_flex()
             .gap_0p5()
@@ -2985,10 +2985,10 @@ mod tests {
     #[gpui::test]
     async fn test_copy_paste_whole_message(cx: &mut TestAppContext) {
         let (context, text_thread_editor, mut cx) = setup_text_thread_editor_text(vec![
-            (Role::User, "What is the Zed editor?"),
+            (Role::User, "What is the GSCode editor?"),
             (
                 Role::Assistant,
-                "Zed is a modern, high-performance code editor designed from the ground up for speed and collaboration.",
+                "GSCode is a modern, high-performance code editor designed from the ground up for speed and collaboration.",
             ),
             (Role::User, ""),
         ],cx).await;
@@ -2998,9 +2998,9 @@ mod tests {
             &text_thread_editor,
             message_range(&context, 0, &mut cx),
             indoc! {"
-                What is the Zed editor?
-                Zed is a modern, high-performance code editor designed from the ground up for speed and collaboration.
-                What is the Zed editor?
+                What is the GSCode editor?
+                GSCode is a modern, high-performance code editor designed from the ground up for speed and collaboration.
+                What is the GSCode editor?
             "},
             &mut cx,
         );
@@ -3010,9 +3010,9 @@ mod tests {
             &text_thread_editor,
             message_range(&context, 1, &mut cx),
             indoc! {"
-                What is the Zed editor?
-                Zed is a modern, high-performance code editor designed from the ground up for speed and collaboration.
-                What is the Zed editor?
+                What is the GSCode editor?
+                GSCode is a modern, high-performance code editor designed from the ground up for speed and collaboration.
+                What is the GSCode editor?
                 Zed is a modern, high-performance code editor designed from the ground up for speed and collaboration.
             "},
             &mut cx,
