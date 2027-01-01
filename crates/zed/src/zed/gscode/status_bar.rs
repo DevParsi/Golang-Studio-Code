@@ -38,7 +38,7 @@ impl Render for GoVersionStatusItem {
             // Cache the Go version on first render; subsequent renders use the cached value.
             // On Windows we use hidden command to avoid flashing console windows.
             // On other platforms, run normally.
-            get_go_version()
+            GoVersionStatusItem::get_go_version()
         });
         div().child(format!("Go: {}", go_version))
     }
