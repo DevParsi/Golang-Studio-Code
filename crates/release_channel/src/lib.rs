@@ -157,9 +157,11 @@ impl ReleaseChannel {
             .map(|channel| channel.0)
     }
 
-    /// Returns whether we want to poll for updates for this [`ReleaseChannel`]
+    /// Returns whether we want to poll for updates for this [`ReleaseChannel`].
+    /// GSCode does not use Zed's update infrastructure, so auto-update is disabled
+    /// for all GSCode builds. Users update manually from GitHub releases.
     pub fn poll_for_updates(&self) -> bool {
-        !matches!(self, ReleaseChannel::Dev)
+        false
     }
 
     /// Returns the display name for this [`ReleaseChannel`].

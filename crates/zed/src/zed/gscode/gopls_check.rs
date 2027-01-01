@@ -1,17 +1,14 @@
 //! Startup check for gopls binary.
-//!
 //! Copyright © Argneshin · Just DevParsi & Coffee
 
 use gpui::App;
-use std::process::Command;
 
 /// Checks if gopls is available on PATH.
 pub fn is_gopls_available() -> bool {
-    Command::new("gopls")
-        .arg("version")
-        .output()
-        .map(|o| o.status.success())
-        .unwrap_or(false)
+    let mut cmd = std::process::Command::new("gopls");
+    cmd.arg("version");
+    let output = cmd.output();
+    output.map(|o| o.status.success()).unwrap_or(false)
 }
 
 /// Suggests installing gopls if missing.

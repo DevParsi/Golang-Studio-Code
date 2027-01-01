@@ -9,13 +9,13 @@
 #   1. Finds Inno Setup (ISCC.exe). Offers to install it with winget if missing.
 #   2. Builds gscode.exe with cargo if target\release\gscode.exe does not exist.
 #   3. Compiles windows\setup-gscode.iss.
-#   4. Verifies target\release\windows-installer\setup-gscode-0.1.0.exe.
+#   4. Verifies target\release\windows-installer\setup-gscode-0.1.1.exe.
 
 $ErrorActionPreference = "Stop"
 
 $RepoRoot = Split-Path -Parent $PSScriptRoot
 $IssFile = Join-Path $PSScriptRoot "setup-gscode.iss"
-$Version = "0.1.0"
+$Version = "0.1.1"
 $OutputExe = Join-Path $RepoRoot "target\release\windows-installer\setup-gscode-$Version.exe"
 $GscodeExe = Join-Path $RepoRoot "target\release\gscode.exe"
 $IconsIco = Join-Path $RepoRoot "assets\gscode\icons\gscode.ico"

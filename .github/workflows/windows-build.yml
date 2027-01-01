@@ -49,7 +49,7 @@ jobs:
         shell: pwsh
         run: |
           $version = (Select-String -Path GSC_VERSION.txt -Pattern '^gscode-version:\s*v(.+)$').Matches[0].Groups[1].Value.Trim()
-          if (-not $version) { $version = "0.1.0" }
+          if (-not $version) { $version = "0.1.1" }
           "version=$version" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
           Write-Host "Version: $version"
 

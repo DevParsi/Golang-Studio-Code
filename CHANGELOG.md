@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.1
+
+- Fixed Windows console (CMD) window flashing caused by background Go/gopls subprocesses
+- Applied CREATE_NO_WINDOW to GSCode subprocess calls on Windows
+- Cached Go version status bar check to avoid repeated subprocess spawns
+- Disabled/configured GSCode auto-update to avoid Zed updater prompts and console windows
+- Windows installer now versioned 0.1.1
+
 ## v0.1.0
 
 First public GSCode release under GSCode's own SemVer 2.0.0 versioning.

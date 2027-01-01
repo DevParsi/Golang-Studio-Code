@@ -2,7 +2,7 @@
 description = "Golang Studio Code (GSCode) — a native, fast IDE for Go"
 edition.workspace = true
 name = "gscode"
-version = "0.1.0"
+version = "0.1.1"
 publish.workspace = true
 license = "GPL-3.0-or-later"
 authors = ["Argneshin <info@argneshin.ir>"]

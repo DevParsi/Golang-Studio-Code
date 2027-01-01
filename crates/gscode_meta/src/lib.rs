@@ -18,7 +18,7 @@ pub const WEBSITE: &str = "https://argneshin.ir";
 pub const CONTACT_EMAIL: &str = "info@argneshin.ir";
 
 /// The GSCode version, displayed as `vX.Y.Z`.
-pub const VERSION: &str = "v0.1.0";
+pub const VERSION: &str = "v0.1.1";
 
 /// Base Zed version from which GSCode is forked.
 pub const BASE_ZED_VERSION: &str = "0.215.3";
@@ -41,7 +41,7 @@ mod tests {
         assert_eq!(SHORT_NAME, "GSCode");
         assert_eq!(TEAM_NAME, "Argneshin");
         assert_eq!(WEBSITE, "https://argneshin.ir");
-        assert_eq!(VERSION, "v0.1.0");
+        assert_eq!(VERSION, "v0.1.1");
     }
 
     #[test]
@@ -49,7 +49,7 @@ mod tests {
         let attr = attribution();
         assert!(attr.contains("Golang Studio Code"));
         assert!(attr.contains("GSCode"));
-        assert!(attr.contains("v0.1.0"));
+        assert!(attr.contains("v0.1.1"));
         assert!(attr.contains("Built by Argneshin"));
         assert!(attr.contains("https://argneshin.ir"));
         assert!(attr.contains("info@argneshin.ir"));

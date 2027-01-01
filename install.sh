@@ -6,7 +6,7 @@
 # (see docs/windows-install.md and windows/setup-gscode.iss).
 set -euo pipefail
 
-VERSION="0.1.0"
+VERSION="0.1.1"
 REPO="DevParsi/Golang-Studio-Code"
 RELEASE_URL="https://github.com/${REPO}/releases/download/v${VERSION}"
 TARBALL="gscode-${VERSION}-linux-x86_64.tar.xz"

@@ -9,7 +9,7 @@
 ; Run scripts/generate-icons.sh (or scripts\generate-icons.ps1 on Windows) first,
 ; so that assets\gscode\icons\gscode.ico and the PNG icons exist.
 
-#define GscodeVersion "0.1.0"
+#define GscodeVersion "0.1.1"
 #define GscodeRepo "https://github.com/DevParsi/Golang-Studio-Code"
 #define GscodeSite "https://argneshin.ir"
 

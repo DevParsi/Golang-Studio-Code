@@ -15,7 +15,7 @@ A native, fast IDE for Go development. Built by Argneshin.
 
 ## Features (Initial Release)
 
-- Version: v0.1.0
+- Version: v0.1.1
 - Default Go configuration for gopls
 - About dialog with Argneshin attribution
 - Go run/test tasks
@@ -58,17 +58,17 @@ cargo build --release --package gscode
 
 ### Download for Windows
 
-Download [setup-gscode-0.1.0.exe](https://github.com/DevParsi/Golang-Studio-Code/releases/download/v0.1.0/setup-gscode-0.1.0.exe) and run it. The installer adds Start Menu shortcuts, an optional desktop shortcut, an optional `gscode` PATH entry, and an optional `.go` file association. See [docs/windows-install.md](docs/windows-install.md) for details.
+Download [setup-gscode-0.1.1.exe](https://github.com/DevParsi/Golang-Studio-Code/releases/download/v0.1.1/setup-gscode-0.1.1.exe) and run it. The installer adds Start Menu shortcuts, an optional desktop shortcut, an optional `gscode` PATH entry, and an optional `.go` file association. See [docs/windows-install.md](docs/windows-install.md) for details.
 
 ### Linux
 
 One-line install (Linux x86_64):
 
 ```bash
-curl -fsSL https://github.com/DevParsi/Golang-Studio-Code/releases/download/v0.1.0/install.sh | bash
+curl -fsSL https://github.com/DevParsi/Golang-Studio-Code/releases/download/v0.1.1/install.sh | bash
 ```
 
-Or download `gscode-0.1.0-linux-x86_64.tar.xz`, extract, and run `./gscode`.
+Or download `gscode-0.1.1-linux-x86_64.tar.xz`, extract, and run `./gscode`.
 
 Uninstall: `bash install.sh --uninstall`
 
