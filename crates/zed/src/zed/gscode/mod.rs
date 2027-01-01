@@ -4,3 +4,4 @@
 
 pub mod gopls_check;
 pub mod status_bar;
+pub mod util;

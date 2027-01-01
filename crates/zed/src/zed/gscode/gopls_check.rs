@@ -2,13 +2,15 @@
 //! Copyright © Argneshin · Just DevParsi & Coffee
 
 use gpui::App;
+use super::util;
 
 /// Checks if gopls is available on PATH.
 pub fn is_gopls_available() -> bool {
     let mut cmd = std::process::Command::new("gopls");
     cmd.arg("version");
-    let output = cmd.output();
-    output.map(|o| o.status.success()).unwrap_or(false)
+    util::run_command(true, cmd)
+        .map(|o| o.status.success())
+        .unwrap_or(false)
 }
 
 /// Suggests installing gopls if missing.
