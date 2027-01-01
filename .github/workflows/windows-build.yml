@@ -11,8 +11,16 @@ permissions:
 jobs:
   windows:
     runs-on: windows-latest
+    env:
+      CARGO_HOME: C:\c
     steps:
       - uses: actions/checkout@v4
+
+      - name: Enable git long paths
+        shell: pwsh
+        run: |
+          git config --global core.longpaths true
+          git config --global --get core.longpaths
 
       - uses: dtolnay/rust-toolchain@stable
         with:
