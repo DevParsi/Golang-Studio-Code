@@ -1464,9 +1464,9 @@ impl ExtensionsPage {
 
         for feature in &self.upsells {
             let banner = match feature {
-                Feature::Agent => self.render_feature_upsell_banner(
-                    " Code support is built-in to GSCode!".into(),
-                    "https://zed.dev/docs/ai/external-agents#-code".into(),
+                Feature::AgentClaude => self.render_feature_upsell_banner(
+                    "AI agent support is built-in to GSCode!".into(),
+                    "https://zed.dev/docs/ai/external-agents".into(),
                     false,
                     cx,
                 ),
